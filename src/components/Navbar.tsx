@@ -50,8 +50,8 @@ export default function Navbar() {
         </nav>
 
         <Link
-          href="#kontak"
-          onClick={(e) => handleScroll(e, "kontak")}
+          href="https://wa.me/6285156985265?text=Assalamualaikum%2C%20saya%20mau%20daftarkan%20putra%2Fi%20saya%20di%20Ajib%20Course"
+          target="_blank"
           className="hidden md:block bg-primary-blue text-white px-4 py-2 rounded-full font-semibold hover:bg-opacity-90 transition duration-300 cursor-pointer shadow-lg"
         >
           Daftar Sekarang

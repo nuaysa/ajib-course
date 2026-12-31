@@ -8,7 +8,7 @@ export default function ContactCTA() {
       icon: <FaWhatsapp className="text-2xl" />,
       label: "WhatsApp",
       value: "0851-5698-5265",
-      href: "https://wa.me/6285156985265",
+      href: "https://wa.me/6285156985265?text=Assalamualaikum%2C%20saya%20mau%20daftarkan%20putra%2Fi%20saya%20di%20Ajib%20Course",
       description: "Hubungi kami via WhatsApp",
     },
     {
