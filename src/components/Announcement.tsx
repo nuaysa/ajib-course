@@ -93,7 +93,7 @@ export default function AnnouncementBanner({
               isWhite ? "text-black/60" : "text-white/80"
             )}
           >
-            Berlaku Desember 2025 – Januari 2026
+            Berlaku Desember 2025 – Januari 2027
           </p>
         </div>
 

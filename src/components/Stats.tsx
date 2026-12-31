@@ -16,7 +16,7 @@ export default function StatsTestimonial() {
                   <span className="text-4xl lg:text-5xl font-bold text-gray-900">
                     <CountUp 
                     from={0} 
-                    to={65} 
+                    to={80} 
                     separator="," 
                     direction="up" 
                     duration={1} 

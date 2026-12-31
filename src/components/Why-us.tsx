@@ -27,7 +27,7 @@ export default function WhyUs() {
           </div>
         </Card>
 
-        <Card>
+        {/* <Card>
           <div className="flex flex-col flex-1">
             <span className="space-y-3">
               <Image src="/love.svg" alt="Icon 3" width={80} height={80} />
@@ -35,7 +35,7 @@ export default function WhyUs() {
             </span>
             <p className="mt-2">Pembelajaran inklusif dan menghargai setiap tahapan perkembangan murid.</p>
           </div>
-        </Card>
+        </Card> */}
         <Card>
           <div className="flex flex-col flex-1">
             <span className="space-y-3">
